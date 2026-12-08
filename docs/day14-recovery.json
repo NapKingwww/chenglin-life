@@ -1,0 +1,22 @@
+{
+  "before": [
+    {
+      "message_id": "1793364205512-0",
+      "consumer": "c1",
+      "time_since_delivered": 27,
+      "times_delivered": 3971
+    }
+  ],
+  "replayed": [
+    {
+      "original": "1793364205512-0",
+      "replay": "1793364323809-0",
+      "payload": {
+        "userId": "2",
+        "voucherId": "914210987",
+        "id": "518973804752404532"
+      }
+    }
+  ],
+  "after": []
+}

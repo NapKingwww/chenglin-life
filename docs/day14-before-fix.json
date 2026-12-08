@@ -1,0 +1,972 @@
+{
+  "started_at": "2026-10-30T20:34:38.773062",
+  "checks": [
+    {
+      "name": "recommend_filters_and_exact_budget",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": true,
+          "data": [
+            {
+              "voucherId": 914384780,
+              "shopId": 1,
+              "title": "Day14 acceptance valid",
+              "payValue": 2000,
+              "actualValue": 2500,
+              "beginTime": "2026-10-30T18:34:39",
+              "endTime": "2026-11-01T20:34:39",
+              "stock": 3,
+              "priority": 1,
+              "discountRatio": 0.8,
+              "reasonCodes": [
+                "SCENE_MATCH",
+                "BUDGET_OK",
+                "SAVING_AMOUNT"
+              ],
+              "reason": "符合聚餐场景；买券价格在预算内；最多可省5元"
+            },
+            {
+              "voucherId": 914384786,
+              "shopId": 1,
+              "title": "Day14 acceptance same_user_concurrent",
+              "payValue": 2000,
+              "actualValue": 2500,
+              "beginTime": "2026-10-30T18:34:39",
+              "endTime": "2026-11-01T20:34:39",
+              "stock": 3,
+              "priority": 1,
+              "discountRatio": 0.8,
+              "reasonCodes": [
+                "SCENE_MATCH",
+                "BUDGET_OK",
+                "SAVING_AMOUNT"
+              ],
+              "reason": "符合聚餐场景；买券价格在预算内；最多可省5元"
+            },
+            {
+              "voucherId": 914384787,
+              "shopId": 1,
+              "title": "Day14 acceptance multi_user_concurrent",
+              "payValue": 2000,
+              "actualValue": 2500,
+              "beginTime": "2026-10-30T18:34:39",
+              "endTime": "2026-11-01T20:34:39",
+              "stock": 2,
+              "priority": 1,
+              "discountRatio": 0.8,
+              "reasonCodes": [
+                "SCENE_MATCH",
+                "BUDGET_OK",
+                "SAVING_AMOUNT"
+              ],
+              "reason": "符合聚餐场景；买券价格在预算内；最多可省5元"
+            },
+            {
+              "voucherId": 914384788,
+              "shopId": 1,
+              "title": "Day14 acceptance ends_during_test",
+              "payValue": 2000,
+              "actualValue": 2500,
+              "beginTime": "2026-10-30T18:34:39",
+              "endTime": "2026-11-01T20:34:39",
+              "stock": 3,
+              "priority": 1,
+              "discountRatio": 0.8,
+              "reasonCodes": [
+                "SCENE_MATCH",
+                "BUDGET_OK",
+                "SAVING_AMOUNT"
+              ],
+              "reason": "符合聚餐场景；买券价格在预算内；最多可省5元"
+            },
+            {
+              "voucherId": 200,
+              "shopId": 1,
+              "title": "Day14·聚餐家庭套餐",
+              "payValue": 2000,
+              "actualValue": 2400,
+              "beginTime": "2026-10-29T20:07:09",
+              "endTime": "2026-11-01T20:07:09",
+              "stock": 49,
+              "priority": 1,
+              "discountRatio": 0.8333333333333334,
+              "reasonCodes": [
+                "SCENE_MATCH",
+                "BUDGET_OK",
+                "SAVING_AMOUNT"
+              ],
+              "reason": "符合聚餐场景；买券价格在预算内；最多可省4元"
+            },
+            {
+              "voucherId": 203,
+              "shopId": 1,
+              "title": "Day14·聚餐5元体验券",
+              "payValue": 500,
+              "actualValue": 600,
+              "beginTime": "2026-10-29T20:07:09",
+              "endTime": "2026-11-01T20:07:09",
+              "stock": 20,
+              "priority": 1,
+              "discountRatio": 0.8333333333333334,
+              "reasonCodes": [
+                "SCENE_MATCH",
+                "BUDGET_OK",
+                "SAVING_AMOUNT"
+              ],
+              "reason": "符合聚餐场景；买券价格在预算内；最多可省1元"
+            },
+            {
+              "voucherId": 209,
+              "shopId": 1,
+              "title": "Day14·并发专用券",
+              "payValue": 2000,
+              "actualValue": 2400,
+              "beginTime": "2026-10-29T20:07:09",
+              "endTime": "2026-11-01T20:07:09",
+              "stock": 3,
+              "priority": 1,
+              "discountRatio": 0.8333333333333334,
+              "reasonCodes": [
+                "SCENE_MATCH",
+                "BUDGET_OK",
+                "SAVING_AMOUNT"
+              ],
+              "reason": "符合聚餐场景；买券价格在预算内；最多可省4元"
+            }
+          ],
+          "total": 7
+        }
+      },
+      "fixture_ids": {
+        "valid": 914384780,
+        "future": 914384781,
+        "expired": 914384782,
+        "unlisted": 914384783,
+        "disabled_scene": 914384784,
+        "zero_stock": 914384785,
+        "same_user_concurrent": 914384786,
+        "multi_user_concurrent": 914384787,
+        "ends_during_test": 914384788
+      }
+    },
+    {
+      "name": "cache_rebuild_after_expiry",
+      "pass": true,
+      "ttl_ms": 62974
+    },
+    {
+      "name": "low_budget_empty",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": true,
+          "data": [],
+          "total": 0
+        }
+      }
+    },
+    {
+      "name": "anonymous_401",
+      "pass": true,
+      "response": {
+        "http": 401,
+        "body": {
+          "raw": ""
+        }
+      }
+    },
+    {
+      "name": "future_reject",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": false,
+          "errorMsg": "秒杀未开始"
+        }
+      },
+      "before": {
+        "orders": [],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793362913823-0"
+          }
+        ]
+      },
+      "after": {
+        "orders": [],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793362913823-0"
+          }
+        ]
+      },
+      "converged": true
+    },
+    {
+      "name": "expired_reject",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": false,
+          "errorMsg": "秒杀已结束"
+        }
+      },
+      "before": {
+        "orders": [],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793362913823-0"
+          }
+        ]
+      },
+      "after": {
+        "orders": [],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793362913823-0"
+          }
+        ]
+      },
+      "converged": true
+    },
+    {
+      "name": "zero_stock_reject",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": false,
+          "errorMsg": "库存不足"
+        }
+      },
+      "before": {
+        "orders": [],
+        "db_stock": 0,
+        "redis_stock": 0,
+        "buyers": [],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793362913823-0"
+          }
+        ]
+      },
+      "after": {
+        "orders": [],
+        "db_stock": 0,
+        "redis_stock": 0,
+        "buyers": [],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793362913823-0"
+          }
+        ]
+      },
+      "converged": true
+    },
+    {
+      "name": "recommend_to_order_persistence",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": true,
+          "data": 518971549894574088
+        }
+      },
+      "state": {
+        "orders": [
+          {
+            "id": 518971549894574088,
+            "user_id": 1,
+            "voucher_id": 914384780,
+            "status": 1
+          }
+        ],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [
+          "1"
+        ],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363680513-0"
+          }
+        ]
+      },
+      "converged": true
+    },
+    {
+      "name": "owner_created",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": true,
+          "data": {
+            "orderId": 518971549894574088,
+            "status": "CREATED"
+          }
+        }
+      }
+    },
+    {
+      "name": "other_user_rejected",
+      "pass": true,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": false,
+          "errorMsg": "无权查看他人订单"
+        }
+      }
+    },
+    {
+      "name": "duplicate_stream_message",
+      "pass": true,
+      "message_id": "1793363681032-0",
+      "before": {
+        "orders": [
+          {
+            "id": 518971549894574088,
+            "user_id": 1,
+            "voucher_id": 914384780,
+            "status": 1
+          }
+        ],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [
+          "1"
+        ],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363680513-0"
+          }
+        ]
+      },
+      "after": {
+        "orders": [
+          {
+            "id": 518971549894574088,
+            "user_id": 1,
+            "voucher_id": 914384780,
+            "status": 1
+          }
+        ],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [
+          "1"
+        ],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363681032-0"
+          }
+        ]
+      },
+      "converged": true
+    },
+    {
+      "name": "unlisted_reject",
+      "pass": false,
+      "response": {
+        "http": 200,
+        "body": {
+          "success": true,
+          "data": 518971554189541385
+        }
+      },
+      "before": {
+        "orders": [],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363681032-0"
+          }
+        ]
+      },
+      "after": {
+        "orders": [
+          {
+            "id": 518971554189541385,
+            "user_id": 1,
+            "voucher_id": 914384783,
+            "status": 1
+          }
+        ],
+        "db_stock": 1,
+        "redis_stock": 1,
+        "buyers": [
+          "1"
+        ],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363681499-0"
+          }
+        ]
+      },
+      "converged": true
+    },
+    {
+      "name": "same_user_concurrent",
+      "pass": true,
+      "request_count": 12,
+      "accepted_count": 1,
+      "converged": true,
+      "all_requests_overlap": true,
+      "initial_stock": 3,
+      "state": {
+        "orders": [
+          {
+            "id": 518971554189541386,
+            "user_id": 1,
+            "voucher_id": 914384786,
+            "status": 1
+          }
+        ],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [
+          "1"
+        ],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363681982-0"
+          }
+        ]
+      },
+      "responses": [
+        {
+          "user_id": 1,
+          "start_ns": 100495135427600,
+          "end_ns": 100495150238200,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": true,
+              "data": 518971554189541386
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495135567300,
+          "end_ns": 100495152805600,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495135724100,
+          "end_ns": 100495153008400,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495135657100,
+          "end_ns": 100495153098400,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495135997300,
+          "end_ns": 100495153048300,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495135877900,
+          "end_ns": 100495152559200,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495136054700,
+          "end_ns": 100495151371100,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495136587500,
+          "end_ns": 100495150697900,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495136277300,
+          "end_ns": 100495153583000,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495136178500,
+          "end_ns": 100495153153400,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495136366100,
+          "end_ns": 100495157129300,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495135080400,
+          "end_ns": 100495153122800,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "重复下单"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "multi_user_concurrent",
+      "pass": true,
+      "request_count": 12,
+      "accepted_count": 2,
+      "converged": true,
+      "all_requests_overlap": true,
+      "initial_stock": 2,
+      "state": {
+        "orders": [
+          {
+            "id": 518971558484508694,
+            "user_id": 2,
+            "voucher_id": 914384787,
+            "status": 1
+          },
+          {
+            "id": 518971558484508695,
+            "user_id": 1,
+            "voucher_id": 914384787,
+            "status": 1
+          }
+        ],
+        "db_stock": 0,
+        "redis_stock": 0,
+        "buyers": [
+          "1",
+          "2"
+        ],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363682475-0"
+          }
+        ]
+      },
+      "responses": [
+        {
+          "user_id": 1,
+          "start_ns": 100495620068000,
+          "end_ns": 100495643209100,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 2,
+          "start_ns": 100495620191200,
+          "end_ns": 100495643968900,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 4,
+          "start_ns": 100495621098100,
+          "end_ns": 100495643937500,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495620539300,
+          "end_ns": 100495641649200,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": true,
+              "data": 518971558484508695
+            }
+          }
+        },
+        {
+          "user_id": 2,
+          "start_ns": 100495620345100,
+          "end_ns": 100495643805600,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": true,
+              "data": 518971558484508694
+            }
+          }
+        },
+        {
+          "user_id": 4,
+          "start_ns": 100495620480200,
+          "end_ns": 100495641696000,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495620648600,
+          "end_ns": 100495644031700,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 2,
+          "start_ns": 100495620902900,
+          "end_ns": 100495642781300,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 4,
+          "start_ns": 100495620726200,
+          "end_ns": 100495643891400,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 1,
+          "start_ns": 100495620807600,
+          "end_ns": 100495643916800,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 2,
+          "start_ns": 100495620978000,
+          "end_ns": 100495643184200,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        },
+        {
+          "user_id": 4,
+          "start_ns": 100495619837100,
+          "end_ns": 100495642815800,
+          "response": {
+            "http": 200,
+            "body": {
+              "success": false,
+              "errorMsg": "库存不足"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "activity_ends_between_requests",
+      "pass": true,
+      "first_response": {
+        "http": 200,
+        "body": {
+          "success": true,
+          "data": 518971558484508706
+        }
+      },
+      "after_end_response": {
+        "http": 200,
+        "body": {
+          "success": false,
+          "errorMsg": "秒杀已结束"
+        }
+      },
+      "state": {
+        "orders": [
+          {
+            "id": 518971558484508706,
+            "user_id": 1,
+            "voucher_id": 914384788,
+            "status": 1
+          }
+        ],
+        "db_stock": 2,
+        "redis_stock": 2,
+        "buyers": [
+          "1"
+        ],
+        "groups": [
+          {
+            "name": "g1",
+            "consumers": 1,
+            "pending": 0,
+            "last-delivered-id": "1793363682949-0"
+          }
+        ]
+      }
+    }
+  ],
+  "fixtures": {
+    "valid": {
+      "voucher_id": 914384780,
+      "initial_stock": 3,
+      "status": 1,
+      "enabled": 1,
+      "begin_time": "2026-10-30 18:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    },
+    "future": {
+      "voucher_id": 914384781,
+      "initial_stock": 2,
+      "status": 1,
+      "enabled": 1,
+      "begin_time": "2026-10-31 20:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    },
+    "expired": {
+      "voucher_id": 914384782,
+      "initial_stock": 2,
+      "status": 1,
+      "enabled": 1,
+      "begin_time": "2026-10-28 20:34:39",
+      "end_time": "2026-10-29 20:34:39",
+      "price_fen": 2000
+    },
+    "unlisted": {
+      "voucher_id": 914384783,
+      "initial_stock": 2,
+      "status": 2,
+      "enabled": 1,
+      "begin_time": "2026-10-30 18:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    },
+    "disabled_scene": {
+      "voucher_id": 914384784,
+      "initial_stock": 2,
+      "status": 1,
+      "enabled": 0,
+      "begin_time": "2026-10-30 18:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    },
+    "zero_stock": {
+      "voucher_id": 914384785,
+      "initial_stock": 0,
+      "status": 1,
+      "enabled": 1,
+      "begin_time": "2026-10-30 18:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    },
+    "same_user_concurrent": {
+      "voucher_id": 914384786,
+      "initial_stock": 3,
+      "status": 1,
+      "enabled": 1,
+      "begin_time": "2026-10-30 18:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    },
+    "multi_user_concurrent": {
+      "voucher_id": 914384787,
+      "initial_stock": 2,
+      "status": 1,
+      "enabled": 1,
+      "begin_time": "2026-10-30 18:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    },
+    "ends_during_test": {
+      "voucher_id": 914384788,
+      "initial_stock": 3,
+      "status": 1,
+      "enabled": 1,
+      "begin_time": "2026-10-30 18:34:39",
+      "end_time": "2026-11-01 20:34:39",
+      "price_fen": 2000
+    }
+  },
+  "limitations": [
+    "Only three existing test users; functional contention verification, no throughput claims.",
+    "Scene enabled=0 controls recommendation visibility; it is not assumed to ban direct purchases.",
+    "Off-shelf rejection wording is not specified by the API contract; inspect response and persistence together if it differs."
+  ],
+  "source_sha256": "cc36e113d7fe62d0f390bd65c675576c716de160970330634a7e1951fc0b9c00",
+  "login_users": [
+    1,
+    2,
+    4
+  ],
+  "final_groups": [
+    {
+      "name": "g1",
+      "consumers": 1,
+      "pending": 0,
+      "last-delivered-id": "1793363682949-0"
+    }
+  ],
+  "queue_drained": true,
+  "cleanup_note": "Fixtures retained for evidence. No existing coupons/orders were deleted or reset.",
+  "finished_at": "2026-10-30T20:34:49.727959"
+}

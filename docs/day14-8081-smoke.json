@@ -1,0 +1,130 @@
+{
+  "time": "2026-10-30T20:47:45.929953",
+  "base_url": "http://127.0.0.1:8081",
+  "checks": [
+    {
+      "name": "8081_off_shelf_fix_loaded",
+      "pass": true,
+      "voucher_id": 914384783,
+      "http": 200,
+      "response": {
+        "success": false,
+        "errorMsg": "优惠券未上架，暂不可抢购"
+      },
+      "orders_before": [
+        {
+          "id": 518971554189541385,
+          "user_id": 1,
+          "voucher_id": 914384783
+        }
+      ],
+      "orders_after": [
+        {
+          "id": 518971554189541385,
+          "user_id": 1,
+          "voucher_id": 914384783
+        }
+      ],
+      "redis_stock_before": "1",
+      "redis_stock_after": "1"
+    },
+    {
+      "name": "8081_other_user_rejected",
+      "pass": true,
+      "response": {
+        "success": false,
+        "errorMsg": "无权查看他人订单"
+      }
+    }
+  ],
+  "groups_default_db": [
+    {
+      "name": "g1",
+      "consumers": 1,
+      "pending": 0,
+      "last-delivered-id": "1793364323809-0"
+    }
+  ],
+  "default_db_unread": false,
+  "recovered_order": [
+    {
+      "id": 518973804752404532,
+      "user_id": 2,
+      "voucher_id": 914210987,
+      "status": 1
+    }
+  ],
+  "recovered_stock_db": 0,
+  "recovered_stock_redis": "0",
+  "temporary_8082_closed": true,
+  "isolated_cleanup": {
+    "voucher_ids": [
+      914235940,
+      914235941,
+      914235942,
+      914235943,
+      914235944,
+      914235945,
+      914235946,
+      914235947,
+      914235948
+    ],
+    "orders_removed": [
+      {
+        "id": 518974564961615876,
+        "user_id": 1,
+        "voucher_id": 914235940,
+        "status": 1
+      },
+      {
+        "id": 518974569256583173,
+        "user_id": 1,
+        "voucher_id": 914235946,
+        "status": 1
+      },
+      {
+        "id": 518974573551550481,
+        "user_id": 1,
+        "voucher_id": 914235947,
+        "status": 1
+      },
+      {
+        "id": 518974573551550483,
+        "user_id": 2,
+        "voucher_id": 914235947,
+        "status": 1
+      },
+      {
+        "id": 518974573551550493,
+        "user_id": 1,
+        "voucher_id": 914235948,
+        "status": 1
+      }
+    ],
+    "redis_db": 15,
+    "redis_keys_before": [
+      "icr:order:2026:10:30",
+      "seckill:order:914235940",
+      "seckill:order:914235946",
+      "seckill:order:914235947",
+      "seckill:order:914235948",
+      "seckill:result:518974564961615876",
+      "seckill:result:518974569256583173",
+      "seckill:result:518974573551550481",
+      "seckill:result:518974573551550483",
+      "seckill:result:518974573551550493",
+      "seckill:stock:914235940",
+      "seckill:stock:914235941",
+      "seckill:stock:914235942",
+      "seckill:stock:914235943",
+      "seckill:stock:914235944",
+      "seckill:stock:914235945",
+      "seckill:stock:914235946",
+      "seckill:stock:914235947",
+      "seckill:stock:914235948",
+      "stream.orders"
+    ],
+    "remaining_vouchers": 0,
+    "remaining_redis_db_keys": 0
+  }
+}
